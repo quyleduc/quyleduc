@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1040 570" role="img" aria-label="ASCII portrait and GitHub profile of Quy, embedded software engineer">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1040 570" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="ASCII portrait and GitHub profile of Quy, embedded software engineer">
 <rect width="1040" height="570" rx="18" fill="#ffffff"/>
 <rect x="1" y="1" width="1038" height="568" rx="17" fill="none" stroke="#d0d7de" stroke-width="2"/>
 <rect x="2" y="2" width="1036" height="57" rx="16" fill="#f6f8fa"/>
@@ -7,54 +7,54 @@
 <circle cx="54" cy="30" r="7" fill="#febc2e"/>
 <circle cx="78" cy="30" r="7" fill="#28c840"/>
 <text x="520" y="37" fill="#57606a" font-size="15" font-weight="500" text-anchor="middle">quyleduc@github: ~</text>
-<text x="44" y="87.0" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">              =%@@%%%@@@%%**@%#@%#%#=+++++#@%+=:</text>
-<text x="44" y="96.65" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">            .*#%@%%@@@@%%%%@%#%%%%%%****#*++%%#*+:</text>
-<text x="44" y="106.3" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">           =***@@%%@@%%%%@@@#%%@@%%@##@#%%#+*%@*%#+.</text>
-<text x="44" y="115.95" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">         .=+#%@@##%@%%%@@@@@%%%@@%@%#@@%%%%@#%%*+###=</text>
-<text x="44" y="125.6" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">        .*#@@@@%%%@@%%@@@@%%@#%@@@%##%@%%@%%%@#**#*+@#.</text>
-<text x="44" y="135.25" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">       .+@@@@@@@@%@@@%%@@%#%@@@%@@%%@@@%@%%%#*#%**%*=%%.</text>
-<text x="44" y="144.9" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">      .:%@@@@@@@@%@@@@@%%@##%%@%%@%@@@@@@%%%##@@**%%*=##.</text>
-<text x="44" y="154.55" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">      .+@%@@@%%@@@@@@@@%%@%%##%%@@%@@@@@@%@@@@@@@#%###+#=</text>
-<text x="44" y="164.2" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">      -#%@@@@%@@@@@@@@%#%@@@@%#%@@%#%@%#@@@@@@%%%%@#%*##*.</text>
-<text x="44" y="173.85000000000002" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">     .*%@@@@@@@@@%%%@@@@@@%@@@%%%@@@%%@#%%%%%%#%%@@@@+###:</text>
-<text x="44" y="183.5" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">     -#%%%@@@@@@@@%%%@@@@@@@@@#=%@@@#+=+*%@@@@%@%@%%###@%-</text>
-<text x="44" y="193.15" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">    .=#%%@@@@%%%%%@@@@@@@@@@%=:+@@%++...+#%@@@@%#%@%@%#%@-</text>
-<text x="44" y="202.8" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">     -#%@@@@@@@@##@@@@%%@@%%#=+#%#- -. :#+=#@@@%@@@@@%**#=</text>
-<text x="44" y="212.45" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">      +%%%@@@@@%==+%%@%#*###@#+=**=*%##%#+-=%@@@@@@@@%##@=</text>
-<text x="44" y="222.1" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">    :=*%@@@@@@@#==-+#%#*::-#@*=--*%@%*=-:.. :*%@@@@@%%#@#:</text>
-<text x="44" y="231.75" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">     .=@@@@@@@%##%@@@@@%*==**=:.-=*+-..::-==-=+*##@@@@%%+</text>
-<text x="44" y="241.4" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">      =%@@@@@@%*+=--=+***++-..:+****###*+--+@@*--=@@@%@%.</text>
-<text x="44" y="251.05" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">      .=@@@@@@#**=-=+**+*##*%%@*--++*@@#==. *%-+%@@#-+*=</text>
-<text x="44" y="260.70000000000005" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">        +@@#@@#+:-+*%@@*--@@%#@. .=---:.  . =+  -%#:-+=</text>
-<text x="44" y="270.35" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">         +@@@@#-=*-.+++=: #%--%*...:-:...   -=  .%==::=.</text>
-<text x="44" y="280.0" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">          .+%%%::....::...%=  :%-    .      +-  .*-*-.:</text>
-<text x="44" y="289.65" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">           .%%#-.......  :#.   :#:        .-+   :+-=::.</text>
-<text x="44" y="299.3" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">           .+*%-        .#+     :*=-::------    :+--.:.</text>
-<text x="44" y="308.95000000000005" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">            -+#=-::::---*+.       .=--:..       :=. ..</text>
-<text x="44" y="318.6" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">            .=*=::::...-+:-=...-=:.:...         :. ..</text>
-<text x="44" y="328.25" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">             .=*.     .=-=*#++==-:.    .        :+=</text>
-<text x="44" y="337.9" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">              :+- .  .:..::::..                 +@.</text>
-<text x="44" y="347.55" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">               :+..  ....    ......   ..        %=</text>
-<text x="44" y="357.2" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">                ::  ...:.:-==-=-==++*#*:       .%.</text>
-<text x="44" y="366.85" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">                 -....:+%%*+-.:...::-:         ==</text>
-<text x="44" y="376.5" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">                 .- ...:--:..  ...            .:.</text>
-<text x="44" y="386.15000000000003" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">                  ::...   ..:-==-.           .. -.</text>
-<text x="44" y="395.8" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">                   -:...   ...:..           .:  =+.</text>
-<text x="44" y="405.45" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">                    ::...  .               ::   .%:.</text>
-<text x="44" y="415.1" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">                     .::...    .         .=-     *...</text>
-<text x="44" y="424.75" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">                       :-............  .:--      -  ....</text>
-<text x="44" y="434.40000000000003" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">                        -+--:::::::-:--: ..     :.   ...:...</text>
-<text x="44" y="444.05" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">                        .+===+****+++=.  ..    ..    .:     ..</text>
-<text x="44" y="453.7" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">                     .:..+:.:-***++=-    .    ..    ..:.      </text>
-<text x="44" y="463.35" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">                  ..::..+#-.:::-==-.         :.     ..-.   .</text>
-<text x="44" y="473.0" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">                ... . .:+*#..:::::.        ::.     .  -.   .</text>
-<text x="44" y="482.65000000000003" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">           ... .  ....:-==@-..:-:.:      .::      ..  -.  .</text>
-<text x="44" y="492.3" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">        ....... .. :..:=--%#....--:.   ...       ..  .:</text>
-<text x="44" y="501.95" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">    ...:...  ....: .. .:.:-@+:..::...:..       ...  ..   .</text>
-<text x="44" y="511.6" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve"> .......    ..     ..  ...::**:.:.-:          ..    .   .</text>
-<text x="44" y="521.25" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">.:: ..      .  ..   .  .. -. =*-:-- .:.     ..</text>
-<text x="44" y="530.9000000000001" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve">... .. .    .  ..      .. .-. :=++: ..  ..:..</text>
-<text x="44" y="540.55" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve"> . ..  .       ...      .. .:-:.*#-  .::::.   .</text>
+<text x="44" y="87.0" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">              =%@@%%%@@@%%**@%#@%#%#=+++++#@%+=:</text>
+<text x="44" y="96.65" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">            .*#%@%%@@@@%%%%@%#%%%%%%****#*++%%#*+:</text>
+<text x="44" y="106.3" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">           =***@@%%@@%%%%@@@#%%@@%%@##@#%%#+*%@*%#+.</text>
+<text x="44" y="115.95" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">         .=+#%@@##%@%%%@@@@@%%%@@%@%#@@%%%%@#%%*+###=</text>
+<text x="44" y="125.6" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">        .*#@@@@%%%@@%%@@@@%%@#%@@@%##%@%%@%%%@#**#*+@#.</text>
+<text x="44" y="135.25" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">       .+@@@@@@@@%@@@%%@@%#%@@@%@@%%@@@%@%%%#*#%**%*=%%.</text>
+<text x="44" y="144.9" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">      .:%@@@@@@@@%@@@@@%%@##%%@%%@%@@@@@@%%%##@@**%%*=##.</text>
+<text x="44" y="154.55" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">      .+@%@@@%%@@@@@@@@%%@%%##%%@@%@@@@@@%@@@@@@@#%###+#=</text>
+<text x="44" y="164.2" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">      -#%@@@@%@@@@@@@@%#%@@@@%#%@@%#%@%#@@@@@@%%%%@#%*##*.</text>
+<text x="44" y="173.85000000000002" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">     .*%@@@@@@@@@%%%@@@@@@%@@@%%%@@@%%@#%%%%%%#%%@@@@+###:</text>
+<text x="44" y="183.5" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">     -#%%%@@@@@@@@%%%@@@@@@@@@#=%@@@#+=+*%@@@@%@%@%%###@%-</text>
+<text x="44" y="193.15" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">    .=#%%@@@@%%%%%@@@@@@@@@@%=:+@@%++...+#%@@@@%#%@%@%#%@-</text>
+<text x="44" y="202.8" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">     -#%@@@@@@@@##@@@@%%@@%%#=+#%#- -. :#+=#@@@%@@@@@%**#=</text>
+<text x="44" y="212.45" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">      +%%%@@@@@%==+%%@%#*###@#+=**=*%##%#+-=%@@@@@@@@%##@=</text>
+<text x="44" y="222.1" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">    :=*%@@@@@@@#==-+#%#*::-#@*=--*%@%*=-:.. :*%@@@@@%%#@#:</text>
+<text x="44" y="231.75" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">     .=@@@@@@@%##%@@@@@%*==**=:.-=*+-..::-==-=+*##@@@@%%+</text>
+<text x="44" y="241.4" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">      =%@@@@@@%*+=--=+***++-..:+****###*+--+@@*--=@@@%@%.</text>
+<text x="44" y="251.05" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">      .=@@@@@@#**=-=+**+*##*%%@*--++*@@#==. *%-+%@@#-+*=</text>
+<text x="44" y="260.70000000000005" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">        +@@#@@#+:-+*%@@*--@@%#@. .=---:.  . =+  -%#:-+=</text>
+<text x="44" y="270.35" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">         +@@@@#-=*-.+++=: #%--%*...:-:...   -=  .%==::=.</text>
+<text x="44" y="280.0" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">          .+%%%::....::...%=  :%-    .      +-  .*-*-.:</text>
+<text x="44" y="289.65" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">           .%%#-.......  :#.   :#:        .-+   :+-=::.</text>
+<text x="44" y="299.3" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">           .+*%-        .#+     :*=-::------    :+--.:.</text>
+<text x="44" y="308.95000000000005" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">            -+#=-::::---*+.       .=--:..       :=. ..</text>
+<text x="44" y="318.6" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">            .=*=::::...-+:-=...-=:.:...         :. ..</text>
+<text x="44" y="328.25" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">             .=*.     .=-=*#++==-:.    .        :+=</text>
+<text x="44" y="337.9" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">              :+- .  .:..::::..                 +@.</text>
+<text x="44" y="347.55" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">               :+..  ....    ......   ..        %=</text>
+<text x="44" y="357.2" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">                ::  ...:.:-==-=-==++*#*:       .%.</text>
+<text x="44" y="366.85" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">                 -....:+%%*+-.:...::-:         ==</text>
+<text x="44" y="376.5" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">                 .- ...:--:..  ...            .:.</text>
+<text x="44" y="386.15000000000003" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">                  ::...   ..:-==-.           .. -.</text>
+<text x="44" y="395.8" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">                   -:...   ...:..           .:  =+.</text>
+<text x="44" y="405.45" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">                    ::...  .               ::   .%:.</text>
+<text x="44" y="415.1" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">                     .::...    .         .=-     *...</text>
+<text x="44" y="424.75" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">                       :-............  .:--      -  ....</text>
+<text x="44" y="434.40000000000003" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">                        -+--:::::::-:--: ..     :.   ...:...</text>
+<text x="44" y="444.05" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">                        .+===+****+++=.  ..    ..    .:     ..</text>
+<text x="44" y="453.7" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">                     .:..+:.:-***++=-    .    ..    ..:.      </text>
+<text x="44" y="463.35" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">                  ..::..+#-.:::-==-.         :.     ..-.   .</text>
+<text x="44" y="473.0" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">                ... . .:+*#..:::::.        ::.     .  -.   .</text>
+<text x="44" y="482.65000000000003" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">           ... .  ....:-==@-..:-:.:      .::      ..  -.  .</text>
+<text x="44" y="492.3" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">        ....... .. :..:=--%#....--:.   ...       ..  .:</text>
+<text x="44" y="501.95" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">    ...:...  ....: .. .:.:-@+:..::...:..       ...  ..   .</text>
+<text x="44" y="511.6" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace"> .......    ..     ..  ...::**:.:.-:          ..    .   .</text>
+<text x="44" y="521.25" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">.:: ..      .  ..   .  .. -. =*-:-- .:.     ..</text>
+<text x="44" y="530.9000000000001" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">... .. .    .  ..      .. .-. :=++: ..  ..:..</text>
+<text x="44" y="540.55" fill="#30363d" font-size="8.7" font-weight="600" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace"> . ..  .       ...      .. .:-:.*#-  .::::.   .</text>
 <path d="M445,84 V523" stroke="#d0d7de" stroke-width="1"/>
 <text x="479" y="111" fill="#0969da" font-size="31" font-weight="700" >quyleduc</text>
 <text x="637" y="110" fill="#57606a" font-size="19" font-weight="500" >@github</text>
@@ -78,8 +78,8 @@
 <text x="748" y="471" fill="#57606a" font-size="15" font-weight="400" >Stars:</text>
 <text x="889" y="471" fill="#1a7f37" font-size="17" font-weight="700" >2</text>
 <text x="479" y="510" fill="#57606a" font-size="15" font-weight="400" >Commits:</text>
-<text x="620" y="510" fill="#1a7f37" font-size="17" font-weight="700" >224</text>
+<text x="620" y="510" fill="#1a7f37" font-size="17" font-weight="700" >225</text>
 <text x="748" y="510" fill="#57606a" font-size="15" font-weight="400" >Contributions:</text>
-<text x="889" y="510" fill="#1a7f37" font-size="17" font-weight="700" >277</text>
+<text x="889" y="510" fill="#1a7f37" font-size="17" font-weight="700" >278</text>
 <text x="1003" y="553" fill="#57606a" font-size="13" font-weight="400" text-anchor="end">updated 2026-12-20 UTC</text>
 </svg>
