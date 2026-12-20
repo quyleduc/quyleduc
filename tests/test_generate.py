@@ -23,6 +23,13 @@ class GeneratorTests(unittest.TestCase):
         ET.fromstring(heat)
         self.assertIn('8 contributions',heat)
 
+    def test_art_is_monospace_and_sunday_first(self):
+        card=generate.render_card({},'@\n@\n','light','preview')
+        self.assertIn('monospace',card)
+        sun=dt.date(2026,11,15)  # a Sunday: must land on the top row
+        heat=generate.render_heatmap({'calendar':[{'contributionDays':[{'date':sun.isoformat(),'contributionCount':8}]}]},'light','x')
+        self.assertIn('y="61" width="13" height="13" rx="2.5" fill="#30a14e"',heat)
+
     def test_missing_stats_are_not_invented(self):
         card=generate.render_card({},'@\n@\n','light','preview')
         ET.fromstring(card)
